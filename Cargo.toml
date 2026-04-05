@@ -20,4 +20,4 @@ audio-mp3 = ["dep:rodio"]
 clap = { version = "4.5", features = ["derive"] }
 crossterm = "0.27"
 rodio = { version = "0.20", optional = true }
-signal-hook = "0.3"
+signal-hook = "0.4"
